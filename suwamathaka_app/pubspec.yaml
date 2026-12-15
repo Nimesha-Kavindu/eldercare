@@ -1,0 +1,58 @@
+name: suwamathaka_app
+description: >-
+  SuwaMathaka (සුවමතක) — Accessibility-first trilingual senior citizen
+  medication reminder & caregiver monitoring app for Sri Lanka.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Backend & Remote Sync (Supabase)
+  supabase_flutter: ^2.8.0
+
+  # Offline-First Local Storage
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+
+  # Connectivity Monitoring
+  connectivity_plus: ^6.1.0
+
+  # Voice Prompts & Audio Feedback
+  flutter_tts: ^4.0.2
+  audioplayers: ^6.1.0
+
+  # Pill Photo Capture & Selection
+  image_picker: ^1.1.2
+
+  # QR Code Display for Caregiver Pairing
+  qr_flutter: ^4.1.0
+
+  # Utilities & Formatting
+  intl: ^0.19.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Optional local audio assets for pre-recorded Sinhala/Tamil/English cues
+  # and confirmation chimes. VoiceService gracefully falls back to TTS when
+  # audio asset files are not yet bundled.
+  # assets:
+  #   - assets/audio/
+  #   - assets/images/
